@@ -2,10 +2,10 @@ import React from 'react';
 import './Projects.css';
 
 const projects = [
+  { title: 'Skills Bank', image: './images/skills-bank.svg', description: 'A personal skills bank with STARR stories, reflection and interview practice.', live: 'https://suz91ka.github.io/skills-bank/', repo: 'https://github.com/suz91ka/skills-bank', category: 'CAREER & LEARNING TOOL' },
   { title: 'Random Quote', image: './images/quote.png', description: 'A small moment of inspiration, built for the web.', live: 'https://suz91ka.github.io/random-quote-machine/', repo: 'https://github.com/suz91ka/random-quote-machine', category: 'INTERACTIVE WEB APP' },
   { title: 'Calculator', image: './images/calculator.png', description: 'Exploring logic and interaction through an everyday tool.', live: 'https://suz91ka.github.io/calculator/', repo: 'https://github.com/suz91ka/calculator', category: 'EVERYDAY TOOLS' },
   { title: 'Jokes Website', image: './images/vtipy.png', description: 'A playful project with a simple goal: a little laughter.', live: 'https://suz91ka.github.io/vtipy/', repo: 'https://github.com/suz91ka/jokes-website', category: 'WEB EXPERIENCE' },
-  { title: 'Skills Bank', image: './images/skills-bank.svg', description: 'A personal skills bank with STARR stories, reflection and interview practice.', live: 'https://suz91ka.github.io/skills-bank/', repo: 'https://github.com/suz91ka/skills-bank', category: 'CAREER & LEARNING TOOL' },
 ];
 
 const Projects: React.FC = () => (
